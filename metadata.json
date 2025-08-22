@@ -1,0 +1,6 @@
+{
+  "name": "Python Code Guardian",
+  "description": "An AI-powered assistant to understand, test, and improve your Python codebase. Features code explanation, diagram generation, pytest creation, and an interactive improvement chatbot with simulated runtime analysis.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
